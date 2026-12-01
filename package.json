@@ -31,7 +31,7 @@
         "deepmerge-ts": "^8.0.2",
         "helmet": "^8.3.0",
         "hono": "4.13.19",
-        "ioredis": "^6.0.0",
+        "ioredis": "^6.1.0",
         "prisma": "7.10.1",
         "rimraf": "^6.1.4",
         "typescript": "^7.0.2"
