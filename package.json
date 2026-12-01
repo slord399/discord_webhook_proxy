@@ -25,7 +25,7 @@
         "@hono/node-server": "2.1.11",
         "@prisma/adapter-better-sqlite3": "^7.10.1",
         "@prisma/client": "^7.10.1",
-        "amqplib": "^2.4.0",
+        "amqplib": "^2.4.2",
         "axios": "^1.21.1",
         "better-sqlite3": "^13.2.0",
         "deepmerge-ts": "^8.0.2",
@@ -39,7 +39,7 @@
     "devDependencies": {
         "@actions/github": "9.1.1",
         "@prisma/config": "^7.10.0",
-        "@types/amqplib": "^0.10.8",
+        "@types/amqplib": "^2.2.1",
         "@types/better-sqlite3": "^9.6.0",
         "@types/node": "^26.6.6",
         "@types/react": "^19.3.0",

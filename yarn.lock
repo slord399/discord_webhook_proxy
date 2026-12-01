@@ -329,12 +329,12 @@
   resolved "https://registry.yarnpkg.com/@standard-schema/spec/-/spec-1.1.0.tgz#a79b55dbaf8604812f52d140b2c9ab41bc150bb8"
   integrity sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==
 
-"@types/amqplib@^0.10.8":
-  version "0.10.8"
-  resolved "https://registry.yarnpkg.com/@types/amqplib/-/amqplib-0.10.8.tgz#23f2945d055e9fd583da672aa5ec0c7350b9e4e6"
-  integrity sha512-vtDp8Pk1wsE/AuQ8/Rgtm6KUZYqcnTgNvEHwzCkX8rL7AGsC6zqAfKAAJhUZXFhM/Pp++tbnUHiam/8vVpPztA==
+"@types/amqplib@^2.2.1":
+  version "2.2.1"
+  resolved "https://registry.yarnpkg.com/@types/amqplib/-/amqplib-2.2.1.tgz#9c12d692d2f25c66e0e13be856b22b61d2cd44a5"
+  integrity sha512-P/mqQzKg3EGkgYGlYCVxukVFbUUq9tQVMACF273hSzfdh2KLa2KswNSRz/TYUxeHUDWdXlEdImMpPEtkwbSHNQ==
   dependencies:
-    "@types/node" "*"
+    amqplib "*"
 
 "@types/better-sqlite3@^9.6.0":
   version "9.6.0"
@@ -748,10 +748,10 @@ ajv@^8.12.0:
     json-schema-traverse "^1.0.0"
     require-from-string "^2.0.2"
 
-amqplib@^2.4.0:
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/amqplib/-/amqplib-2.4.0.tgz#16841501b4d0a8fcb78ea9bdb1f68c8a4a2c019d"
-  integrity sha512-HNxvtv3etFqFNTJZlXCQLGljtxghyY7Wz9elG7qHMfj4O2Fdpd+XrQuJ+4NQ6M7+9NjGHNk5XncNsnb1nqIPYw==
+amqplib@*, amqplib@^2.4.2:
+  version "2.4.3"
+  resolved "https://registry.yarnpkg.com/amqplib/-/amqplib-2.4.3.tgz#900a8a458f04bfa53b60960be8b5c9d0a40661e8"
+  integrity sha512-WWdpwphKYa2UxVYXqN1QjBdgs5j7pcGPmmLqz+wcvyRdp7bsM+SWP17wMFvYepziVseGLutYsvlV7tnjg/9W0Q==
 
 asynckit@^0.4.0:
   version "0.4.0"
