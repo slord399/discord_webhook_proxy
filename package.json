@@ -29,7 +29,7 @@
         "axios": "^1.22.0",
         "better-sqlite3": "^13.2.0",
         "deepmerge-ts": "^8.0.2",
-        "helmet": "^8.3.0",
+        "helmet": "^9.0.0",
         "hono": "5.0.1",
         "ioredis": "^6.1.1",
         "prisma": "7.10.1",
