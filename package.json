@@ -25,7 +25,7 @@
         "@hono/node-server": "2.1.11",
         "@prisma/adapter-better-sqlite3": "^7.10.1",
         "@prisma/client": "^7.10.1",
-        "amqplib": "^2.4.2",
+        "amqplib": "^2.4.4",
         "axios": "^1.22.0",
         "better-sqlite3": "^13.2.0",
         "deepmerge-ts": "^8.0.2",
