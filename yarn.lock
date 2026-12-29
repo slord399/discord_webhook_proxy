@@ -1353,10 +1353,10 @@ alchemy@2.0.0-beta.88:
     tinyglobby "^0.2.17"
     yaml "^2.9.1"
 
-amqplib@*, amqplib@^2.4.4:
-  version "2.4.4"
-  resolved "https://registry.yarnpkg.com/amqplib/-/amqplib-2.4.4.tgz#e02484f1979395f19d771ca035215fbc71047ea9"
-  integrity sha512-IY11nvnVG1rGFqWt6Wb6HST5DjEF0lkstjqonhyfVFn4ASsQwcAqPUdgP0lpCxHRYU8w+BaVz8ZCqkxrhrnI4Q==
+amqplib@*, amqplib@^2.4.5:
+  version "2.4.5"
+  resolved "https://registry.yarnpkg.com/amqplib/-/amqplib-2.4.5.tgz#fdaf82afc1bbe1b6d7e969c70f7dc984f7d8b183"
+  integrity sha512-AlwqUug9rpP4BG2lHETDUVS6J5VDyUPUeRWkJA7NVuKu7QGKFYFs3/U0ztYoSq2RYn3sq45M7z1/9vxGg8HXPA==
 
 ansi-regex@^6.2.2:
   version "6.6.0"
