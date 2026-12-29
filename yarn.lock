@@ -1317,10 +1317,10 @@ helmet@^9.0.0:
   resolved "https://registry.yarnpkg.com/helmet/-/helmet-9.0.0.tgz#cc1cd4d19e1af0a2be2a2216300edbe25583485d"
   integrity sha512-qUB7OsI+3U0xCSYLJZE10TwIwG+I87WtJYUhSc/A/uEiWMYW8y425Ey8OODnZXm+P8WCr8qdtWEMHnH2D/bgfg==
 
-hono@5.0.3:
-  version "5.0.3"
-  resolved "https://registry.yarnpkg.com/hono/-/hono-5.0.3.tgz#c183433da209283375eebd0e351c081f4473466e"
-  integrity sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==
+hono@5.0.5:
+  version "5.0.5"
+  resolved "https://registry.yarnpkg.com/hono/-/hono-5.0.5.tgz#12a045185d1f730e5cbd293f687695a0282a7f5a"
+  integrity sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw==
 
 https-proxy-agent@^5.0.1:
   version "5.0.1"
